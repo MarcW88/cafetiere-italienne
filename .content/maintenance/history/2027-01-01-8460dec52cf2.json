@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "url": "/comparatifs/meilleure-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/cafetiere-italienne-vs-espresso/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/modeles/bialetti-moka-induction/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/comparatifs/petite-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/changer-joint-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/modeles/bialetti-venus/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/comment-choisir-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/comment-utiliser-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/detartrer-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/dosage-cafe-cafetiere-italienne/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    }
+  ]
+}

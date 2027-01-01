@@ -1,1 +1,95 @@
-{"schema_version": 1, "pages": {}}
+{
+  "schema_version": 1,
+  "pages": {
+    "/comparatifs/meilleure-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "0032ab70ce639d089c317632aeb9dd90ea10602667ebddfce8bda45570c21fd5",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/cafetiere-italienne-vs-espresso/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "0850c587c257c0a3203cb535c01538de77318c55021c01d9fcc6beca35460122",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/modeles/bialetti-moka-induction/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "f37e96268dff7a9b03cbc11d4320583703b933c4ebc6a5bfbe374e8e71a3b5fd",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/model-content-workflow/SKILL.md"
+    },
+    "/comparatifs/petite-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "eb95d85030dbfeeee6aa7669c94580298e009d584a27ffa98b17e9757e55a3fb",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/changer-joint-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "5b1ba4640948ad7cf5160ef94d3437d8c38d4981e0428e50cb44533c0ec247ab",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/modeles/bialetti-venus/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "6d7ae5a306e82cb1fd3b937a1ee568c734a05d674c8e083608414c7f6fea7b79",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/model-content-workflow/SKILL.md"
+    },
+    "/guides/comment-choisir-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "4f9cd6ac4b00f3b42bf4547d94d629c3606902f8f370ff521dc92abd0be63512",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/guides/comment-utiliser-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "25a928c56c8d791dfb93996f85f59829546d08673dd7e905585f421f29dea9dd",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/guides/detartrer-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "0340d7748888fabb26b06da04ae8ef7100cfd2514e99bfb721dfde2dac8a72ae",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/guides/dosage-cafe-cafetiere-italienne/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "3ab633c55439bad93b8d89caeb7bf3ce1493bdf1ac5060f8763853ef5ad257ee",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    }
+  }
+}
